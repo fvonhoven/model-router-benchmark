@@ -1,0 +1,1767 @@
+{
+  "mode": "recorded",
+  "note": "Recorded from live API calls by scripts/measure.ts.",
+  "recordedAt": "2026-11-19T20:29:02.473Z",
+  "entries": {
+    "gpt-4o-mini|cls-01": {
+      "text": "positive",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 72,
+        "outputTokens": 1
+      },
+      "latencyMs": 1494,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-02": {
+      "text": "Negative",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 67,
+        "outputTokens": 1
+      },
+      "latencyMs": 807,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-03": {
+      "text": "Neutral",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 69,
+        "outputTokens": 1
+      },
+      "latencyMs": 611,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-04": {
+      "text": "politics",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 63,
+        "outputTokens": 2
+      },
+      "latencyMs": 816,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-05": {
+      "text": "technology",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 61,
+        "outputTokens": 1
+      },
+      "latencyMs": 712,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-06": {
+      "text": "Spam",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 59,
+        "outputTokens": 1
+      },
+      "latencyMs": 1438,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-07": {
+      "text": "Dutch",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 56,
+        "outputTokens": 1
+      },
+      "latencyMs": 591,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|cls-08": {
+      "text": "shipping",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 66,
+        "outputTokens": 1
+      },
+      "latencyMs": 661,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-01": {
+      "text": "{\n  \"invoice_number\": \"4471\",\n  \"vendor\": \"Northwind Traders\",\n  \"total\": 1250.00,\n  \"due_date\": \"2024-04-01\"\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 103,
+        "outputTokens": 43
+      },
+      "latencyMs": 880,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-02": {
+      "text": "{\n  \"room\": \"4B\",\n  \"topic\": \"Q2 budget\",\n  \"attendees\": [\"Priya\", \"Tom\"]\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 87,
+        "outputTokens": 31
+      },
+      "latencyMs": 693,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-03": {
+      "text": "{\n  \"name\": \"Dr. Elena Vasquez\",\n  \"age\": 42,\n  \"profession\": \"cardiologist\",\n  \"city\": \"Denver\"\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 81,
+        "outputTokens": 36
+      },
+      "latencyMs": 1042,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-04": {
+      "text": "{\n  \"brand\": \"Trek\",\n  \"model\": \"FX 3 Disc\",\n  \"year\": 2023,\n  \"size\": \"M\",\n  \"price\": 620\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 90,
+        "outputTokens": 42
+      },
+      "latencyMs": 1636,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-05": {
+      "text": "{\n  \"flight\": \"BA117\",\n  \"departure_time\": \"08:25\",\n  \"arrival_time\": \"11:10\",\n  \"gate\": \"B32\"\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 87,
+        "outputTokens": 38
+      },
+      "latencyMs": 818,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-06": {
+      "text": "{\n  \"title\": \"Senior Backend Engineer\",\n  \"remote\": true,\n  \"min_salary\": 180000,\n  \"max_salary\": 210000\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 35
+      },
+      "latencyMs": 821,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-07": {
+      "text": "{\n  \"oven_temp_f\": 425,\n  \"bake_minutes\": 35,\n  \"servings\": 4\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 84,
+        "outputTokens": 28
+      },
+      "latencyMs": 1941,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|ext-08": {
+      "text": "{\n  \"ticket_id\": 88213,\n  \"user\": \"jsmith\",\n  \"version\": \"2.4.1\",\n  \"priority\": \"high\",\n  \"assignee\": \"Marta\"\n}",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 46
+      },
+      "latencyMs": 995,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-01": {
+      "text": "The Riverside Public Library will extend its hours until midnight during exam weeks for four weeks, following a petition from local college students that garnered 3,000 signatures, with funding provided by a grant from the Friends of the Library.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 45
+      },
+      "latencyMs": 1150,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-02": {
+      "text": "Meadow Farms is recalling 40,000 cans of infant formula due to the detection of a harmful bacterium, with no reported illnesses, and is offering refunds while halting production at the affected facility.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 101,
+        "outputTokens": 41
+      },
+      "latencyMs": 815,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-03": {
+      "text": "The city council approved a protected bike lane along Main Street, set to begin construction in spring and remove 60 parking spaces, despite opposition from business owners and support from cycling groups.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 36
+      },
+      "latencyMs": 945,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-04": {
+      "text": "A third consecutive dry summer has led to an 18 percent reduction in the regional wheat harvest, causing a 12 percent rise in flour prices last month, with bakers anticipating further increases, prompting the agriculture ministry to plan the release of strategic reserves in October.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 86,
+        "outputTokens": 52
+      },
+      "latencyMs": 921,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-05": {
+      "text": "Voltcycle raised $40 million in a Series B round led by Greenline Ventures to fund a second recycling plant in Nevada and double its workforce by next year.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 32
+      },
+      "latencyMs": 1080,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-06": {
+      "text": "A study of 12,000 adults over 60 revealed that those who walked at least 30 minutes daily had a systolic blood pressure approximately 6 points lower than non-walkers, particularly among individuals who had not previously exercised.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 101,
+        "outputTokens": 48
+      },
+      "latencyMs": 979,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-07": {
+      "text": "Skyway Airlines cancelled over 200 flights on Monday due to a six-hour software outage affecting its crew scheduling system, attributed to a vendor update, and is providing rebooking or refunds to affected passengers.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 83,
+        "outputTokens": 40
+      },
+      "latencyMs": 1011,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|sum-08": {
+      "text": "The National Museum will return 72 bronze artifacts to Nigeria after a decade of negotiations, originally taken during a colonial expedition in 1897, while retaining replicas and co-hosting a touring exhibition with Nigerian curators.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 43
+      },
+      "latencyMs": 1163,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-01": {
+      "text": "```js\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 102,
+        "outputTokens": 45
+      },
+      "latencyMs": 946,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-02": {
+      "text": "```js\nfunction reverseString(s) {\n  return s.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 75,
+        "outputTokens": 20
+      },
+      "latencyMs": 742,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-03": {
+      "text": "```js\nfunction isPalindrome(s) {\n  // should ignore case and spaces\n  const cleaned = s.replace(/\\s+/g, \"\").toLowerCase();\n  return cleaned === cleaned.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 46
+      },
+      "latencyMs": 1192,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-04": {
+      "text": "```js\nfunction maxOf(arr) {\n  let best = -Infinity;\n  for (const x of arr) {\n    if (x > best) best = x;\n  }\n  return best;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 101,
+        "outputTokens": 44
+      },
+      "latencyMs": 1118,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-05": {
+      "text": "```js\nfunction factorial(n) {\n  if (n === 0) return 1;\n  return n * factorial(n - 1);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 32
+      },
+      "latencyMs": 1022,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-06": {
+      "text": "```js\nfunction dedupe(arr) {\n  // keep first occurrence, preserve order\n  return arr.filter((x, i) => arr.indexOf(x) === i);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 38
+      },
+      "latencyMs": 1019,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-07": {
+      "text": "```js\nfunction countWords(s) {\n  return s.trim().split(/\\s+/).length;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 76,
+        "outputTokens": 23
+      },
+      "latencyMs": 817,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|code-08": {
+      "text": "```js\nfunction fizzbuzz(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 119,
+        "outputTokens": 62
+      },
+      "latencyMs": 1491,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|rsn-01": {
+      "text": "To find the average speed over the whole trip, we need to calculate the total distance traveled and the total time taken.\n\n1. **Calculate the total distance:**\n   - The first part of the trip is 180 km.\n   - The second part of the trip is 120 km.\n   - Total distance = 180 km + 120 km = 300 km.\n\n2. **Calculate the total time:**\n   - The time taken for the first part of the trip is 2.5 hours.\n   - The time taken for the second part of the trip is 1.5 hours.\n   - Total time = 2.5 hours + 1.5 hours = 4 hours.\n\n3. **Calculate the average speed:**\n   - Average speed is calculated using the formula:\n     \\[\n     \\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}}\n     \\]\n   - Plugging in the values:\n     \\[\n     \\text{Average Speed} = \\frac{300 \\text{ km}}{4 \\text{ hours}} = 75 \\text{ km/h}\n     \\]\n\nThus, the average speed over the whole trip is 75 km/h.\n\nFinal answer: Answer: 75",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 75,
+        "outputTokens": 260
+      },
+      "latencyMs": 3306,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|rsn-02": {
+      "text": "To find the original price of the shirt before the discount, we can use the following steps:\n\n1. Let the original price be \\( P \\).\n2. The shirt is sold at a 20% discount, which means the customer pays 80% of the original price.\n3. We can express this mathematically as:\n   \\[\n   0.80P = 40\n   \\]\n4. To find \\( P \\), we can divide both sides of the equation by 0.80:\n   \\[\n   P = \\frac{40}{0.80}\n   \\]\n5. Now, we calculate \\( \\frac{40}{0.80} \\):\n   \\[\n   P = 50\n   \\]\n\nThus, the original price of the shirt was $50.\n\nFinal answer:\nAnswer: 50",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 57,
+        "outputTokens": 171
+      },
+      "latencyMs": 2067,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|rsn-03": {
+      "text": "Let's denote Maya's current age as \\( x \\).\n\nAccording to the problem, in 6 years, Maya's age will be \\( x + 6 \\).\n\nFour years ago, Maya's age was \\( x - 4 \\).\n\nThe problem states that in 6 years, Maya will be twice as old as she was 4 years ago. We can set up the equation:\n\n\\[\nx + 6 = 2(x - 4)\n\\]\n\nNow, let's solve the equation step by step.\n\n1. Expand the right side of the equation:\n\n\\[\nx + 6 = 2x - 8\n\\]\n\n2. Rearrange the equation to isolate \\( x \\):\n\n\\[\n6 + 8 = 2x - x\n\\]\n\nThis simplifies to:\n\n\\[\n14 = x\n\\]\n\nSo, Maya's current age is \\( x = 14 \\).\n\nThus, the final answer is:\n\nAnswer: 14",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 61,
+        "outputTokens": 194
+      },
+      "latencyMs": 3661,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|rsn-04": {
+      "text": "To determine how many different committees of 3 people can be chosen from a group of 7 people, we can use the combination formula, which is given by:\n\n\\[\nC(n, r) = \\frac{n!}{r!(n - r)!}\n\\]\n\nwhere:\n- \\( n \\) is the total number of items (in this case, people),\n- \\( r \\) is the number of items to choose (in this case, committee members),\n- \\( ! \\) denotes factorial, which is the product of all positive integers up to that number.\n\nIn this problem, we have:\n- \\( n = 7 \\) (the total number of people),\n- \\( r = 3 \\) (the number of people to choose for the committee).\n\nNow we can plug these values into the combination formula:\n\n\\[\nC(7, 3) = \\frac{7!}{3!(7 - 3)!} = \\frac{7!}{3! \\cdot 4!}\n\\]\n\nNext, we calculate the factorials:\n\n- \\( 7! = 7 \\times 6 \\times 5 \\times 4! \\)\n- \\( 3! = 3 \\times 2 \\times 1 = 6 \\)\n- \\( 4! = 4 \\times 3 \\times 2 \\times 1 = 24 \\)\n\nNow substituting these into the formula:\n\n\\[\nC(7, 3) = \\frac{7 \\times 6 \\times 5 \\times 4!}{3! \\cdot 4!} = \\frac{7 \\times 6 \\times 5}{3!}\n\\]\n\nNow we can simplify:\n\n\\[\nC(7, 3) = \\frac{7 \\times 6 \\times 5}{6} = 7 \\times 5 = 35\n\\]\n\nThus, the number of",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 56,
+        "outputTokens": 400
+      },
+      "latencyMs": 4422,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "length"
+    },
+    "gpt-4o-mini|rsn-05": {
+      "text": "To calculate the amount in the account after 3 years with an initial investment of $1000 at an interest rate of 5% compounded annually, we can use the formula for compound interest:\n\n\\[\nA = P(1 + r)^t\n\\]\n\nwhere:\n- \\( A \\) is the amount of money accumulated after n years, including interest.\n- \\( P \\) is the principal amount (the initial amount of money).\n- \\( r \\) is the annual interest rate (decimal).\n- \\( t \\) is the number of years the money is invested or borrowed.\n\nGiven:\n- \\( P = 1000 \\)\n- \\( r = 0.05 \\) (5% as a decimal)\n- \\( t = 3 \\)\n\nNow, we can substitute these values into the formula:\n\n\\[\nA = 1000(1 + 0.05)^3\n\\]\n\nCalculating \\( (1 + 0.05) \\):\n\n\\[\n1 + 0.05 = 1.05\n\\]\n\nNow raise \\( 1.05 \\) to the power of 3:\n\n\\[\n1.05^3 = 1.157625\n\\]\n\nNow multiply this by the principal amount:\n\n\\[\nA = 1000 \\times 1.157625 = 1157.625\n\\]\n\nFinally, we round this to the nearest dollar:\n\n\\[\nA \\approx 1158\n\\]\n\nThus, the amount in the account after 3 years is:\n\nAnswer: 1158",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 67,
+        "outputTokens": 316
+      },
+      "latencyMs": 3548,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "stop"
+    },
+    "gpt-4o-mini|rsn-06": {
+      "text": "To solve the problem, we first need to determine the rate at which each pipe fills the tank.\n\n1. **Calculate the filling rate of Pipe A:**\n   - Pipe A fills the tank in 6 hours, so its rate is:\n     \\[\n     \\text{Rate of Pipe A} = \\frac{1 \\text{ tank}}{6 \\text{ hours}} = \\frac{1}{6} \\text{ tanks per hour}\n     \\]\n\n2. **Calculate the filling rate of Pipe B:**\n   - Pipe B fills the tank in 3 hours, so its rate is:\n     \\[\n     \\text{Rate of Pipe B} = \\frac{1 \\text{ tank}}{3 \\text{ hours}} = \\frac{1}{3} \\text{ tanks per hour}\n     \\]\n\n3. **Combine the rates of both pipes:**\n   - When both pipes are open, their rates add together:\n     \\[\n     \\text{Combined Rate} = \\text{Rate of Pipe A} + \\text{Rate of Pipe B} = \\frac{1}{6} + \\frac{1}{3}\n     \\]\n\n   - To add these fractions, we need a common denominator. The least common multiple of 6 and 3 is 6. We can rewrite \\(\\frac{1}{3}\\) as \\(\\frac{2}{6}\\):\n     \\[\n     \\text{Combined Rate} = \\frac{1}{6} + \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2} \\text{ tanks per hour}\n     \\]\n\n4. **Calculate the time to fill the tank with both pipes open:**\n   - If the combined rate is \\(\\frac{1}{2}\\) tanks per hour, then the time \\(t\\) to fill 1 tank is the reciprocal of the rate:\n    ",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 73,
+        "outputTokens": 400
+      },
+      "latencyMs": 4902,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "length"
+    },
+    "gpt-4o-mini|rsn-07": {
+      "text": "To find the 10th term of the sequence 2, 6, 12, 20, 30, ..., we first need to identify the pattern in the sequence.\n\nLet's look at the terms:\n\n1. The first term is 2.\n2. The second term is 6.\n3. The third term is 12.\n4. The fourth term is 20.\n5. The fifth term is 30.\n\nNext, we can calculate the differences between consecutive terms:\n\n- 6 - 2 = 4\n- 12 - 6 = 6\n- 20 - 12 = 8\n- 30 - 20 = 10\n\nNow, we have the first differences: 4, 6, 8, 10.\n\nNext, we can calculate the differences of these first differences (the second differences):\n\n- 6 - 4 = 2\n- 8 - 6 = 2\n- 10 - 8 = 2\n\nThe second differences are constant (2), which indicates that the original sequence is quadratic.\n\nWe can express the nth term of a quadratic sequence in the form:\n\n\\[ a_n = An^2 + Bn + C \\]\n\nTo find the coefficients A, B, and C, we can use the first few terms of the sequence:\n\n1. For n = 1: \\( A(1^2) + B(1) + C = 2 \\) → \\( A + B + C = 2 \\) (Equation 1)\n2. For n = 2: \\( A(2^2) + B(2) + C = 6 \\) → \\( 4A + 2B + C = 6 \\) (Equation 2)\n3. For n = 3: \\( A(3^2) + B(3) + C = 12 \\) → \\( 9A + 3B",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 69,
+        "outputTokens": 400
+      },
+      "latencyMs": 6169,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "length"
+    },
+    "gpt-4o-mini|rsn-08": {
+      "text": "To find the total cost of 12 pens and 20 pencils, we will first calculate the cost of the pens and then the cost of the pencils.\n\n**Step 1: Calculate the cost of 12 pens.**\n\nPens sell at a rate of 3 for $2. \n\nFirst, we find the cost per pen:\n\\[\n\\text{Cost per pen} = \\frac{2 \\text{ dollars}}{3 \\text{ pens}} = \\frac{2}{3} \\text{ dollars per pen}\n\\]\n\nNow, we calculate the total cost for 12 pens:\n\\[\n\\text{Total cost for 12 pens} = 12 \\text{ pens} \\times \\frac{2}{3} \\text{ dollars per pen} = 12 \\times \\frac{2}{3} = \\frac{24}{3} = 8 \\text{ dollars}\n\\]\n\n**Step 2: Calculate the cost of 20 pencils.**\n\nPencils sell at a rate of 5 for $1.\n\nFirst, we find the cost per pencil:\n\\[\n\\text{Cost per pencil} = \\frac{1 \\text{ dollar}}{5 \\text{ pencils}} = \\frac{1}{5} \\text{ dollars per pencil}\n\\]\n\nNow, we calculate the total cost for 20 pencils:\n\\[\n\\text{Total cost for 20 pencils} = 20 \\text{ pencils} \\times \\frac{1}{5} \\text{ dollars per pencil} = 20 \\times \\frac{1}{5} = 4 \\text{ dollars}\n\\]\n\n**Step 3: Calculate the total cost for both pens and pencils.**\n\nNow we add the total costs of the pens and pencils:\n\\[\n\\text{Total cost} = \\text{Total cost for pens} + \\text{Total cost for pencils} = 8 \\text{ dollars} +",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 70,
+        "outputTokens": 400
+      },
+      "latencyMs": 4204,
+      "model": "gpt-4o-mini-2024-07-18",
+      "stopReason": "length"
+    },
+    "claude-haiku-4-5|cls-01": {
+      "text": "positive",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 71,
+        "outputTokens": 4
+      },
+      "latencyMs": 631,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-02": {
+      "text": "negative",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 64,
+        "outputTokens": 4
+      },
+      "latencyMs": 474,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-03": {
+      "text": "Neutral",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 68,
+        "outputTokens": 5
+      },
+      "latencyMs": 520,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-04": {
+      "text": "politics",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 61,
+        "outputTokens": 4
+      },
+      "latencyMs": 359,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-05": {
+      "text": "Technology",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 59,
+        "outputTokens": 4
+      },
+      "latencyMs": 398,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-06": {
+      "text": "Spam",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 59,
+        "outputTokens": 5
+      },
+      "latencyMs": 422,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-07": {
+      "text": "Dutch",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 53,
+        "outputTokens": 4
+      },
+      "latencyMs": 554,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|cls-08": {
+      "text": "refund",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 65,
+        "outputTokens": 5
+      },
+      "latencyMs": 423,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-01": {
+      "text": "```json\n{\n  \"invoice_number\": \"4471\",\n  \"vendor\": \"Northwind Traders\",\n  \"total\": 1250.00,\n  \"due_date\": \"2024-04-01\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 109,
+        "outputTokens": 60
+      },
+      "latencyMs": 805,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-02": {
+      "text": "```json\n{\n  \"room\": \"4B\",\n  \"topic\": \"review the Q2 budget\",\n  \"attendees\": [\"Priya\", \"Tom\"]\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 47
+      },
+      "latencyMs": 814,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-03": {
+      "text": "```json\n{\n  \"name\": \"Elena Vasquez\",\n  \"age\": 42,\n  \"profession\": \"cardiologist\",\n  \"city\": \"Denver\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 81,
+        "outputTokens": 48
+      },
+      "latencyMs": 729,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-04": {
+      "text": "```json\n{\n  \"brand\": \"Trek\",\n  \"model\": \"FX 3 Disc\",\n  \"year\": 2023,\n  \"size\": \"M\",\n  \"price\": 620\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 57
+      },
+      "latencyMs": 804,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-05": {
+      "text": "```json\n{\n  \"flight\": \"BA117\",\n  \"departure_time\": \"08:25\",\n  \"arrival_time\": \"11:10\",\n  \"gate\": \"B32\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 53
+      },
+      "latencyMs": 713,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-06": {
+      "text": "```json\n{\n  \"title\": \"Senior Backend Engineer\",\n  \"remote\": true,\n  \"min_salary\": 180000,\n  \"max_salary\": 210000\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 49
+      },
+      "latencyMs": 633,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-07": {
+      "text": "```json\n{\n  \"oven_temp_f\": 425,\n  \"bake_minutes\": 35,\n  \"servings\": 4\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 43
+      },
+      "latencyMs": 672,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|ext-08": {
+      "text": "```json\n{\n  \"ticket_id\": 88213,\n  \"user\": \"jsmith\",\n  \"version\": \"2.4.1\",\n  \"priority\": \"high\",\n  \"assignee\": \"Marta\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 62
+      },
+      "latencyMs": 841,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-01": {
+      "text": "The Riverside Public Library will extend its hours until midnight during exam weeks following a student petition, with extended hours funded by a grant and already showing increased demand.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 35
+      },
+      "latencyMs": 902,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-02": {
+      "text": "Meadow Farms is recalling 40,000 cans of infant formula from six states due to traces of bacteria found in routine testing, with no reported illnesses and full refunds available.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 109,
+        "outputTokens": 45
+      },
+      "latencyMs": 835,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-03": {
+      "text": "The city council approved a protected bike lane on Main Street despite business owners' opposition, with construction set to begin in spring and result in the loss of 60 parking spaces.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 39
+      },
+      "latencyMs": 715,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-04": {
+      "text": "A third consecutive dry summer has reduced the wheat harvest by 18 percent, causing flour prices to rise 12 percent with further increases expected, prompting the agriculture ministry to release strategic reserves in October.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 86,
+        "outputTokens": 45
+      },
+      "latencyMs": 817,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-05": {
+      "text": "Voltcycle raised $40 million in Series B funding to expand its EV battery recycling operations by building a second plant in Nevada and doubling its workforce.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 38
+      },
+      "latencyMs": 627,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-06": {
+      "text": "A study of 12,000 adults over 60 found that daily 30-minute walks lowered systolic blood pressure by approximately 6 points, with the greatest benefit for previously sedentary individuals.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 104,
+        "outputTokens": 48
+      },
+      "latencyMs": 781,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-07": {
+      "text": "Skyway Airlines cancelled over 200 flights Monday due to a six-hour software outage in its crew scheduling system caused by a vendor update, offering affected passengers rebooking or refunds.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 85,
+        "outputTokens": 44
+      },
+      "latencyMs": 739,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|sum-08": {
+      "text": "The National Museum agreed to return 72 bronze artifacts taken from Nigeria during a colonial expedition in 1897, after a decade of negotiations, while retaining replicas and planning a co-hosted touring exhibition with Nigerian curators.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 50
+      },
+      "latencyMs": 920,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-01": {
+      "text": "```js\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 107,
+        "outputTokens": 56
+      },
+      "latencyMs": 688,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-02": {
+      "text": "```js\nfunction reverseString(s) {\n  return s.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 30
+      },
+      "latencyMs": 559,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-03": {
+      "text": "```js\nfunction isPalindrome(s) {\n  // should ignore case and spaces\n  const cleaned = s.toLowerCase().replace(/\\s+/g, \"\");\n  return cleaned === cleaned.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 109,
+        "outputTokens": 60
+      },
+      "latencyMs": 732,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-04": {
+      "text": "```js\nfunction maxOf(arr) {\n  let best = -Infinity;\n  for (const x of arr) {\n    if (x > best) best = x;\n  }\n  return best;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 106,
+        "outputTokens": 56
+      },
+      "latencyMs": 677,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-05": {
+      "text": "```js\nfunction factorial(n) {\n  if (n === 0) return 1;\n  return n * factorial(n - 1);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 41
+      },
+      "latencyMs": 603,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-06": {
+      "text": "```js\nfunction dedupe(arr) {\n  // keep first occurrence, preserve order\n  return arr.filter((x, i) => arr.indexOf(x) === i);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 100,
+        "outputTokens": 47
+      },
+      "latencyMs": 773,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-07": {
+      "text": "```js\nfunction countWords(s) {\n  return s.trim().split(/\\s+/).length;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 32
+      },
+      "latencyMs": 653,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|code-08": {
+      "text": "```js\nfunction fizzbuzz(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 133,
+        "outputTokens": 82
+      },
+      "latencyMs": 915,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-01": {
+      "text": "# Average Speed Calculation\n\n**Step 1: Find the total distance traveled**\n- First segment: 180 km\n- Second segment: 120 km\n- Total distance = 180 + 120 = 300 km\n\n**Step 2: Find the total time taken**\n- First segment: 2.5 hours\n- Second segment: 1.5 hours\n- Total time = 2.5 + 1.5 = 4 hours\n\n**Step 3: Calculate average speed**\n$$\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}} = \\frac{300 \\text{ km}}{4 \\text{ hours}} = 75 \\text{ km/h}$$\n\nAnswer: 75",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 181
+      },
+      "latencyMs": 1636,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-02": {
+      "text": "# Finding the Original Price\n\nLet me work backwards from the discounted price.\n\n**Given information:**\n- Final price after discount: $40\n- Discount: 20%\n\n**Setting up the equation:**\n\nIf there's a 20% discount, the customer pays 80% of the original price.\n\nLet x = original price\n\n0.80x = 40\n\n**Solving for x:**\n\nx = 40 ÷ 0.80\nx = 50\n\n**Verification:**\n- Original price: $50\n- 20% discount: $50 × 0.20 = $10\n- Final price: $50 - $10 = $40 ✓\n\nAnswer: 50",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 57,
+        "outputTokens": 164
+      },
+      "latencyMs": 1739,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-03": {
+      "text": "# Solving Maya's Age Problem\n\nLet me define the variable:\n- Let M = Maya's current age\n\n**Set up the equation based on the given information:**\n\n\"In 6 years Maya will be twice as old as she was 4 years ago\"\n\n- In 6 years, Maya will be: M + 6\n- 4 years ago, Maya was: M - 4\n- The equation is: M + 6 = 2(M - 4)\n\n**Solve:**\n\nM + 6 = 2M - 8\n\n6 + 8 = 2M - M\n\n14 = M\n\n**Check:**\n- Current age: 14\n- In 6 years: 14 + 6 = 20\n- 4 years ago: 14 - 4 = 10\n- Is 20 twice 10? Yes ✓\n\nAnswer: 14",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 62,
+        "outputTokens": 213
+      },
+      "latencyMs": 2250,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-04": {
+      "text": "# Committees of 3 from 7 People\n\nThis is a **combination** problem since the order doesn't matter in a committee (choosing persons A, B, C is the same as choosing C, B, A).\n\nThe formula for combinations is:\n$$C(n,k) = \\binom{n}{k} = \\frac{n!}{k!(n-k)!}$$\n\nWhere n = 7 (total people) and k = 3 (committee size)\n\n## Calculation\n\n$$C(7,3) = \\frac{7!}{3!(7-3)!} = \\frac{7!}{3! \\cdot 4!}$$\n\n$$= \\frac{7 \\times 6 \\times 5 \\times 4!}{3! \\times 4!}$$\n\n$$= \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1}$$\n\n$$= \\frac{210}{6}$$\n\n$$= 35$$\n\nAnswer: **35**",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 57,
+        "outputTokens": 249
+      },
+      "latencyMs": 2151,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-05": {
+      "text": "# Compound Interest Calculation\n\nI need to use the compound interest formula:\n$$A = P(1 + r)^t$$\n\nWhere:\n- P = principal ($1000)\n- r = annual interest rate (0.05)\n- t = time in years (3)\n- A = final amount\n\n## Calculation\n\n$$A = 1000(1 + 0.05)^3$$\n\n$$A = 1000(1.05)^3$$\n\n$$A = 1000(1.157625)$$\n\n$$A = 1157.625$$\n\n## Rounding\n\nRounded to the nearest dollar: **$1158**\n\nAnswer: 1158",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 69,
+        "outputTokens": 159
+      },
+      "latencyMs": 1584,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-06": {
+      "text": "# Solving the Tank Filling Problem\n\n**Step 1: Find the rate of each pipe**\n\n- Pipe A fills the tank in 6 hours → Rate = 1/6 tank per hour\n- Pipe B fills the tank in 3 hours → Rate = 1/3 tank per hour\n\n**Step 2: Find the combined rate**\n\nWhen both pipes are open, their rates add:\n- Combined rate = 1/6 + 1/3\n- Combined rate = 1/6 + 2/6 = 3/6 = 1/2 tank per hour\n\n**Step 3: Calculate time to fill the tank**\n\nIf they fill 1/2 of the tank per hour, the time to fill 1 complete tank is:\n- Time = 1 ÷ (1/2) = 2 hours\n\n**Answer: 2**",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 76,
+        "outputTokens": 207
+      },
+      "latencyMs": 2099,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-07": {
+      "text": "# Finding the 10th Term\n\nLet me first identify the pattern by looking at the differences between consecutive terms.\n\n**Finding the pattern:**\n- 1st term: 2\n- 2nd term: 6\n- 3rd term: 12\n- 4th term: 20\n- 5th term: 30\n\n**First differences:**\n- 6 - 2 = 4\n- 12 - 6 = 6\n- 20 - 12 = 8\n- 30 - 20 = 10\n\nThe first differences are: 4, 6, 8, 10, ... (increasing by 2 each time)\n\n**Finding the general formula:**\n\nLet me check if each term follows a pattern:\n- 1st term: 2 = 1 × 2\n- 2nd term: 6 = 2 × 3\n- 3rd term: 12 = 3 × 4\n- 4th term: 20 = 4 × 5\n- 5th term: 30 = 5 × 6\n\nThe pattern is: **nth term = n(n + 1)**\n\n**Finding the 10th term:**\n\n10th term = 10 × 11 = **110**\n\nAnswer: 110",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 68,
+        "outputTokens": 307
+      },
+      "latencyMs": 2703,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "claude-haiku-4-5|rsn-08": {
+      "text": "I need to find the total cost of 12 pens and 20 pencils.\n\n**Cost of pens:**\n- Pens sell at 3 for $2\n- I need 12 pens\n- Number of groups of 3: 12 ÷ 3 = 4 groups\n- Cost: 4 × $2 = $8\n\n**Cost of pencils:**\n- Pencils sell at 5 for $1\n- I need 20 pencils\n- Number of groups of 5: 20 ÷ 5 = 4 groups\n- Cost: 4 × $1 = $4\n\n**Total cost:**\n$8 + $4 = $12\n\nAnswer: 12",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 178
+      },
+      "latencyMs": 1374,
+      "model": "claude-haiku-4-5-20251001",
+      "stopReason": "end_turn"
+    },
+    "gpt-4o|cls-01": {
+      "text": "Positive",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 72,
+        "outputTokens": 1
+      },
+      "latencyMs": 776,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-02": {
+      "text": "Negative",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 67,
+        "outputTokens": 1
+      },
+      "latencyMs": 773,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-03": {
+      "text": "Neutral",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 69,
+        "outputTokens": 1
+      },
+      "latencyMs": 499,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-04": {
+      "text": "Politics",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 63,
+        "outputTokens": 1
+      },
+      "latencyMs": 620,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-05": {
+      "text": "Technology",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 61,
+        "outputTokens": 1
+      },
+      "latencyMs": 607,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-06": {
+      "text": "Spam",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 59,
+        "outputTokens": 1
+      },
+      "latencyMs": 714,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-07": {
+      "text": "Dutch",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 56,
+        "outputTokens": 1
+      },
+      "latencyMs": 602,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|cls-08": {
+      "text": "shipping",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 66,
+        "outputTokens": 1
+      },
+      "latencyMs": 638,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-01": {
+      "text": "```json\n{\n  \"invoice_number\": \"4471\",\n  \"vendor\": \"Northwind Traders\",\n  \"total\": 1250.00,\n  \"due_date\": \"2024-04-01\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 103,
+        "outputTokens": 47
+      },
+      "latencyMs": 1018,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-02": {
+      "text": "```json\n{\n    \"room\": \"4B\",\n    \"topic\": \"review the Q2 budget\",\n    \"attendees\": [\"Priya\", \"Tom\"]\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 87,
+        "outputTokens": 37
+      },
+      "latencyMs": 837,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-03": {
+      "text": "```json\n{\n    \"name\": \"Dr. Elena Vasquez\",\n    \"age\": 42,\n    \"profession\": \"cardiologist\",\n    \"city\": \"Denver\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 81,
+        "outputTokens": 40
+      },
+      "latencyMs": 984,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-04": {
+      "text": "```json\n{\n  \"brand\": \"Trek\",\n  \"model\": \"FX 3 Disc\",\n  \"year\": 2023,\n  \"size\": \"M\",\n  \"price\": 620\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 90,
+        "outputTokens": 46
+      },
+      "latencyMs": 716,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-05": {
+      "text": "```json\n{\n    \"flight\": \"BA117\",\n    \"departure_time\": \"08:25\",\n    \"arrival_time\": \"11:10\",\n    \"gate\": \"B32\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 87,
+        "outputTokens": 42
+      },
+      "latencyMs": 921,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-06": {
+      "text": "```json\n{\n  \"title\": \"Senior Backend Engineer\",\n  \"remote\": true,\n  \"min_salary\": 180000,\n  \"max_salary\": 210000\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 39
+      },
+      "latencyMs": 808,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-07": {
+      "text": "```json\n{\n    \"oven_temp_f\": 425,\n    \"bake_minutes\": 35,\n    \"servings\": 4\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 84,
+        "outputTokens": 32
+      },
+      "latencyMs": 1022,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|ext-08": {
+      "text": "```json\n{\n    \"ticket_id\": 88213,\n    \"user\": \"jsmith\",\n    \"version\": \"2.4.1\",\n    \"priority\": \"high\",\n    \"assignee\": \"Marta\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 50
+      },
+      "latencyMs": 920,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-01": {
+      "text": "The Riverside Public Library will extend its hours until midnight for four weeks during exam periods, following a 3,000-signature petition from college students, funded by a grant from the Friends of the Library, with study room bookings already doubling.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 48
+      },
+      "latencyMs": 1166,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-02": {
+      "text": "Meadow Farms is recalling 40,000 cans of infant formula in six states due to bacterial contamination, offering refunds and halting production at the affected plant, though no illnesses have been reported.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 101,
+        "outputTokens": 39
+      },
+      "latencyMs": 773,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-03": {
+      "text": "The city council approved a protected bike lane on Main Street by a 7 to 2 vote after two years of public hearings, with construction starting in spring and resulting in the removal of 60 parking spaces, despite opposition from business owners and support from cycling groups.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 53
+      },
+      "latencyMs": 815,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-04": {
+      "text": "A third consecutive dry summer reduced the regional wheat harvest by 18 percent, causing flour prices to rise by 12 percent last month, with bakers warning of further increases, prompting the agriculture ministry to plan the release of strategic reserves in October.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 86,
+        "outputTokens": 49
+      },
+      "latencyMs": 1125,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-05": {
+      "text": "Voltcycle secured $40 million in a Series B round led by Greenline Ventures to fund a second recycling plant in Nevada and double its workforce by next year.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 32
+      },
+      "latencyMs": 739,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-06": {
+      "text": "A study of 12,000 adults over 60 found that daily 30-minute walks significantly reduced systolic blood pressure by about 6 points, especially in previously inactive individuals, after adjusting for weight and diet.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 101,
+        "outputTokens": 43
+      },
+      "latencyMs": 783,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-07": {
+      "text": "Skyway Airlines canceled over 200 flights on Monday due to a six-hour software outage in its crew scheduling system caused by a vendor update, offering rebooking or refunds to affected passengers.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 83,
+        "outputTokens": 37
+      },
+      "latencyMs": 929,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|sum-08": {
+      "text": "The National Museum will return 72 bronze artifacts taken in 1897 to Nigeria after a decade of negotiations, while retaining replicas and co-hosting a touring exhibition with Nigerian curators.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 37
+      },
+      "latencyMs": 919,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-01": {
+      "text": "```js\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 102,
+        "outputTokens": 45
+      },
+      "latencyMs": 956,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-02": {
+      "text": "```js\nfunction reverseString(s) {\n  return s.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 75,
+        "outputTokens": 20
+      },
+      "latencyMs": 558,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-03": {
+      "text": "```js\nfunction isPalindrome(s) {\n  // should ignore case and spaces\n  const cleaned = s.replace(/\\s+/g, \"\").toLowerCase();\n  return cleaned === cleaned.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 46
+      },
+      "latencyMs": 1034,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-04": {
+      "text": "```js\nfunction maxOf(arr) {\n  if (arr.length === 0) return undefined;\n  let best = arr[0];\n  for (const x of arr) {\n    if (x > best) best = x;\n  }\n  return best;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 101,
+        "outputTokens": 57
+      },
+      "latencyMs": 864,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-05": {
+      "text": "```js\nfunction factorial(n) {\n  if (n === 0) return 1;\n  return n * factorial(n - 1);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 32
+      },
+      "latencyMs": 870,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-06": {
+      "text": "```js\nfunction dedupe(arr) {\n  // keep first occurrence, preserve order\n  return arr.filter((x, i) => arr.indexOf(x) === i);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 38
+      },
+      "latencyMs": 797,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-07": {
+      "text": "```js\nfunction countWords(s) {\n  return s.trim().split(/\\s+/).filter(word => word.length > 0).length;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 76,
+        "outputTokens": 32
+      },
+      "latencyMs": 791,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|code-08": {
+      "text": "```js\nfunction fizzbuzz(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 119,
+        "outputTokens": 62
+      },
+      "latencyMs": 850,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|rsn-01": {
+      "text": "To find the average speed of the train over the whole trip, we need to calculate the total distance traveled and the total time taken, and then use the formula for average speed:\n\n\\[\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}}\n\\]\n\n**Step 1: Calculate the total distance traveled.**\n\nThe train travels two segments:\n- First segment: 180 km\n- Second segment: 120 km\n\nTotal distance = 180 km + 120 km = 300 km\n\n**Step 2: Calculate the total time taken.**\n\nThe train travels for:\n- First segment: 2.5 hours\n- Second segment: 1.5 hours\n\nTotal time = 2.5 hours + 1.5 hours = 4 hours\n\n**Step 3: Calculate the average speed.**\n\nUsing the formula for average speed:\n\n\\[\n\\text{Average speed} = \\frac{\\text{Total distance}}{\\text{Total time}} = \\frac{300 \\text{ km}}{4 \\text{ hours}} = 75 \\text{ km/h}\n\\]\n\nThus, the average speed of the train over the whole trip is:\n\nAnswer: 75 km/h",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 75,
+        "outputTokens": 255
+      },
+      "latencyMs": 2342,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|rsn-02": {
+      "text": "To find the original price of the shirt before the discount, we need to understand that the $40 is the price after a 20% discount has been applied. This means that $40 represents 80% of the original price (since 100% - 20% = 80%).\n\nLet's denote the original price as \\( P \\).\n\nSince $40 is 80% of the original price, we can write the equation:\n\n\\[ 0.8 \\times P = 40 \\]\n\nTo find \\( P \\), we need to solve for it by dividing both sides of the equation by 0.8:\n\n\\[ P = \\frac{40}{0.8} \\]\n\nNow, perform the division:\n\n\\[ P = 50 \\]\n\nThus, the original price of the shirt was $50.\n\nAnswer: 50",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 57,
+        "outputTokens": 168
+      },
+      "latencyMs": 1771,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|rsn-03": {
+      "text": "To solve the problem, let's define Maya's current age as \\( x \\).\n\nAccording to the problem, in 6 years, Maya's age will be \\( x + 6 \\).\n\nThe problem also states that in 6 years, Maya will be twice as old as she was 4 years ago. Four years ago, Maya's age was \\( x - 4 \\).\n\nThe equation based on the problem statement is:\n\\[\nx + 6 = 2(x - 4)\n\\]\n\nNow, let's solve the equation step by step:\n\n1. Expand the right side of the equation:\n   \\[\n   x + 6 = 2x - 8\n   \\]\n\n2. Subtract \\( x \\) from both sides to get:\n   \\[\n   6 = x - 8\n   \\]\n\n3. Add 8 to both sides to solve for \\( x \\):\n   \\[\n   x = 14\n   \\]\n\nThus, Maya's current age is 14.\n\nAnswer: 14",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 61,
+        "outputTokens": 211
+      },
+      "latencyMs": 2214,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "gpt-4o|rsn-04": {
+      "text": "To solve this problem, we need to determine how many different combinations of 3 people can be selected from a group of 7 people. This is a classic combination problem, where the order of selection does not matter.\n\nThe formula for combinations is given by:\n\n\\[\nC(n, r) = \\frac{n!}{r!(n-r)!}\n\\]\n\nwhere \\( n \\) is the total number of items to choose from, \\( r \\) is the number of items to choose, and \\( ! \\) denotes factorial, which is the product of all positive integers up to that number.\n\nIn this problem, \\( n = 7 \\) and \\( r = 3 \\). Plugging these values into the formula, we get:\n\n\\[\nC(7, 3) = \\frac{7!}{3!(7-3)!} = \\frac{7!}{3! \\times 4!}\n\\]\n\nFirst, calculate the factorials:\n\n- \\( 7! = 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 5040 \\)\n- \\( 3! = 3 \\times 2 \\times 1 = 6 \\)\n- \\( 4! = 4 \\times 3 \\times 2 \\times 1 = 24 \\)\n\nNow substitute these values back into the combination formula:\n\n\\[\nC(7, 3) = \\frac{5040}{6 \\times 24}\n\\]\n\nCalculate the denominator:\n\n\\[\n6 \\times 24 = 144\n\\]\n\nNow divide the numerator by the denominator:\n\n\\[\nC(7, 3) = \\frac{5040}{144} = 35\n\\]\n\nThus, the number of different committees of 3 people that can be chosen from a group of 7 people is:\n\n\\[\n\\text{Answer: } 35",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 56,
+        "outputTokens": 400
+      },
+      "latencyMs": 2699,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "length"
+    },
+    "gpt-4o|rsn-05": {
+      "text": "To solve this problem, we will use the formula for compound interest:\n\n\\[ A = P \\left(1 + \\frac{r}{n}\\right)^{nt} \\]\n\nwhere:\n- \\( A \\) is the amount of money accumulated after n years, including interest.\n- \\( P \\) is the principal amount (the initial amount of money).\n- \\( r \\) is the annual interest rate (decimal).\n- \\( n \\) is the number of times that interest is compounded per year.\n- \\( t \\) is the time the money is invested for in years.\n\nIn this problem:\n- \\( P = 1000 \\) (the initial investment),\n- \\( r = 0.05 \\) (5% interest rate),\n- \\( n = 1 \\) (interest is compounded annually),\n- \\( t = 3 \\) (the investment is for 3 years).\n\nSubstituting these values into the formula gives:\n\n\\[ A = 1000 \\left(1 + \\frac{0.05}{1}\\right)^{1 \\times 3} \\]\n\nSimplifying inside the parentheses:\n\n\\[ A = 1000 \\left(1 + 0.05\\right)^3 \\]\n\n\\[ A = 1000 \\times (1.05)^3 \\]\n\nNow, calculate \\( (1.05)^3 \\):\n\n\\[ (1.05)^3 = 1.05 \\times 1.05 \\times 1.05 \\]\n\nFirst, calculate \\( 1.05 \\times 1.05 \\):\n\n\\[ 1.05 \\times 1.05 = 1.1025 \\]\n\nNext, multiply by 1.05 again:\n\n\\[ 1.1025 \\times 1.05 = 1.157625 \\]\n\nNow, substitute back to find \\( A \\):\n\n\\[ A = 1000 \\times 1.157625 \\]\n\n\\[ A = ",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 67,
+        "outputTokens": 400
+      },
+      "latencyMs": 3645,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "length"
+    },
+    "gpt-4o|rsn-06": {
+      "text": "To solve this problem, we need to determine the combined rate at which both pipes fill the tank and then calculate the time it takes to fill the tank at this combined rate.\n\n1. **Determine the rate of Pipe A:**\n   - Pipe A fills the tank in 6 hours. Therefore, the rate of Pipe A is \\( \\frac{1}{6} \\) of the tank per hour.\n\n2. **Determine the rate of Pipe B:**\n   - Pipe B fills the tank in 3 hours. Therefore, the rate of Pipe B is \\( \\frac{1}{3} \\) of the tank per hour.\n\n3. **Calculate the combined rate of both pipes:**\n   - To find the combined rate, we add the rates of Pipe A and Pipe B:\n   \\[\n   \\text{Combined rate} = \\frac{1}{6} + \\frac{1}{3}\n   \\]\n\n4. **Find a common denominator to add the fractions:**\n   - The least common denominator of 6 and 3 is 6. Convert \\( \\frac{1}{3} \\) to have a denominator of 6:\n   \\[\n   \\frac{1}{3} = \\frac{2}{6}\n   \\]\n\n5. **Add the fractions:**\n   \\[\n   \\frac{1}{6} + \\frac{2}{6} = \\frac{3}{6} = \\frac{1}{2}\n   \\]\n\n6. **Interpret the combined rate:**\n   - The combined rate of both pipes is \\( \\frac{1}{2} \\) of the tank per hour. This means that together, the pipes fill half of the tank in one hour.\n\n7. **Calculate the time to fill the tank:**\n   - Since the combined rate is \\( \\frac{1}{2} \\) of the tank per hour, it takes 2 hours to fill the entire tank",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 73,
+        "outputTokens": 400
+      },
+      "latencyMs": 4368,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "length"
+    },
+    "gpt-4o|rsn-07": {
+      "text": "To find the 10th term of the sequence, we first need to identify the pattern or rule governing the sequence. Let's examine the given terms:\n\n1. The first term is 2.\n2. The second term is 6.\n3. The third term is 12.\n4. The fourth term is 20.\n5. The fifth term is 30.\n\nLet's look at the differences between consecutive terms:\n\n- The difference between the second term and the first term is \\(6 - 2 = 4\\).\n- The difference between the third term and the second term is \\(12 - 6 = 6\\).\n- The difference between the fourth term and the third term is \\(20 - 12 = 8\\).\n- The difference between the fifth term and the fourth term is \\(30 - 20 = 10\\).\n\nThe differences are 4, 6, 8, 10, which form an arithmetic sequence with a common difference of 2.\n\nLet's denote the nth term of the sequence as \\(a_n\\). We can observe that the differences between consecutive terms increase by 2 each time. This suggests that the sequence might be related to the sum of consecutive integers.\n\nLet's try to express the nth term in terms of n. Notice that:\n\n- The first term \\(a_1 = 2\\) can be expressed as \\(1 \\times 2\\).\n- The second term \\(a_2 = 6\\) can be expressed as \\(2 \\times 3\\).\n- The third term \\(a_3 = 12\\) can be expressed as \\(3 \\times 4\\).\n- The fourth term \\(a_4 = 20\\) can be expressed as \\(4 \\times 5\\).\n- The fifth term \\(a_5 = 30\\) can be expressed as \\(5 \\times 6\\).\n\nThis suggests that the nth term \\(a_n\\) is given by the",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 69,
+        "outputTokens": 400
+      },
+      "latencyMs": 3747,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "length"
+    },
+    "gpt-4o|rsn-08": {
+      "text": "To find the total cost of 12 pens and 20 pencils, we need to calculate the cost of the pens and the cost of the pencils separately, and then add them together.\n\n**Step 1: Calculate the cost of 12 pens.**\n\nPens are sold at a rate of 3 pens for $2. We need to find out how many groups of 3 pens are in 12 pens:\n\n\\[\n\\frac{12 \\text{ pens}}{3 \\text{ pens/group}} = 4 \\text{ groups}\n\\]\n\nSince each group of 3 pens costs $2, the cost for 4 groups is:\n\n\\[\n4 \\text{ groups} \\times 2 \\text{ dollars/group} = 8 \\text{ dollars}\n\\]\n\n**Step 2: Calculate the cost of 20 pencils.**\n\nPencils are sold at a rate of 5 pencils for $1. We need to find out how many groups of 5 pencils are in 20 pencils:\n\n\\[\n\\frac{20 \\text{ pencils}}{5 \\text{ pencils/group}} = 4 \\text{ groups}\n\\]\n\nSince each group of 5 pencils costs $1, the cost for 4 groups is:\n\n\\[\n4 \\text{ groups} \\times 1 \\text{ dollar/group} = 4 \\text{ dollars}\n\\]\n\n**Step 3: Calculate the total cost.**\n\nAdd the cost of the pens and the cost of the pencils:\n\n\\[\n8 \\text{ dollars (for pens)} + 4 \\text{ dollars (for pencils)} = 12 \\text{ dollars}\n\\]\n\nThus, the total cost of 12 pens and 20 pencils is:\n\n\\[\n\\text{Answer: } 12\n\\]",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 70,
+        "outputTokens": 366
+      },
+      "latencyMs": 2630,
+      "model": "gpt-4o-2024-08-06",
+      "stopReason": "stop"
+    },
+    "claude-sonnet-4-5|cls-01": {
+      "text": "positive",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 71,
+        "outputTokens": 4
+      },
+      "latencyMs": 1573,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-02": {
+      "text": "negative",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 64,
+        "outputTokens": 4
+      },
+      "latencyMs": 1675,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-03": {
+      "text": "neutral",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 68,
+        "outputTokens": 4
+      },
+      "latencyMs": 1346,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-04": {
+      "text": "politics",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 61,
+        "outputTokens": 4
+      },
+      "latencyMs": 1467,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-05": {
+      "text": "technology",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 59,
+        "outputTokens": 4
+      },
+      "latencyMs": 1296,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-06": {
+      "text": "Spam",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 59,
+        "outputTokens": 5
+      },
+      "latencyMs": 1128,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-07": {
+      "text": "Dutch",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 53,
+        "outputTokens": 4
+      },
+      "latencyMs": 1325,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|cls-08": {
+      "text": "shipping",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 65,
+        "outputTokens": 4
+      },
+      "latencyMs": 1120,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-01": {
+      "text": "```json\n{\n  \"invoice_number\": \"4471\",\n  \"vendor\": \"Northwind Traders\",\n  \"total\": 1250.00,\n  \"due_date\": \"2024-04-01\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 109,
+        "outputTokens": 60
+      },
+      "latencyMs": 1951,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-02": {
+      "text": "```json\n{\n  \"room\": \"4B\",\n  \"topic\": \"review the Q2 budget\",\n  \"attendees\": [\"Priya\", \"Tom\"]\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 47
+      },
+      "latencyMs": 1665,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-03": {
+      "text": "```json\n{\n  \"name\": \"Dr. Elena Vasquez\",\n  \"age\": 42,\n  \"profession\": \"cardiologist\",\n  \"city\": \"Denver\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 81,
+        "outputTokens": 50
+      },
+      "latencyMs": 1813,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-04": {
+      "text": "```json\n{\n  \"brand\": \"Trek\",\n  \"model\": \"FX 3 Disc\",\n  \"year\": 2023,\n  \"size\": \"M\",\n  \"price\": 620\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 57
+      },
+      "latencyMs": 1840,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-05": {
+      "text": "```json\n{\n  \"flight\": \"BA117\",\n  \"departure_time\": \"08:25\",\n  \"arrival_time\": \"11:10\",\n  \"gate\": \"B32\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 53
+      },
+      "latencyMs": 1724,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-06": {
+      "text": "```json\n{\n  \"title\": \"Senior Backend Engineer\",\n  \"remote\": true,\n  \"min_salary\": 180000,\n  \"max_salary\": 210000\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 49
+      },
+      "latencyMs": 1611,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-07": {
+      "text": "```json\n{\n  \"oven_temp_f\": 425,\n  \"bake_minutes\": 35,\n  \"servings\": 4\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 43
+      },
+      "latencyMs": 1372,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|ext-08": {
+      "text": "```json\n{\n  \"ticket_id\": 88213,\n  \"user\": \"jsmith\",\n  \"version\": \"2.4.1\",\n  \"priority\": \"high\",\n  \"assignee\": \"Marta\"\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 62
+      },
+      "latencyMs": 1944,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-01": {
+      "text": "The Riverside Public Library will extend its hours until midnight during exam weeks for four weeks following a 3,000-signature student petition, with funding from the Friends of the Library and study room bookings already doubled.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 47
+      },
+      "latencyMs": 2047,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-02": {
+      "text": "Meadow Farms is recalling 40,000 cans of infant formula in six states due to bacterial contamination found during routine testing, with no reported illnesses and customers eligible for full refunds.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 109,
+        "outputTokens": 47
+      },
+      "latencyMs": 1943,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-03": {
+      "text": "After two years of hearings, the city council approved a protected bike lane on Main Street in a 7-2 vote, with construction starting in spring despite business owner opposition and the removal of 60 parking spaces.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 49
+      },
+      "latencyMs": 2414,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-04": {
+      "text": "A third straight dry summer reduced the regional wheat harvest by 18%, causing flour prices to jump 12% last month, with the agriculture ministry planning to release strategic reserves in October.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 86,
+        "outputTokens": 40
+      },
+      "latencyMs": 1963,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-05": {
+      "text": "Voltcycle raised $40 million in Series B funding led by Greenline Ventures to build a second recycling plant in Nevada and double its workforce by next year.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 40
+      },
+      "latencyMs": 1847,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-06": {
+      "text": "A study of 12,000 adults over 60 found that walking at least 30 minutes daily lowered systolic blood pressure by about 6 points, with the greatest effect in previously sedentary individuals.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 104,
+        "outputTokens": 50
+      },
+      "latencyMs": 2118,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-07": {
+      "text": "Skyway Airlines cancelled over 200 flights on Monday due to a six-hour software outage in its crew scheduling system caused by a vendor update, offering affected passengers rebooking or refunds.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 85,
+        "outputTokens": 45
+      },
+      "latencyMs": 1529,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|sum-08": {
+      "text": "The National Museum will return 72 bronze artifacts looted from Nigeria in 1897 after a decade of negotiations, retaining replicas and partnering on a touring exhibition.",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 89,
+        "outputTokens": 40
+      },
+      "latencyMs": 1945,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-01": {
+      "text": "```js\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 1; i <= n; i++) {\n    total += i;\n  }\n  return total;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 107,
+        "outputTokens": 56
+      },
+      "latencyMs": 1838,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-02": {
+      "text": "```js\nfunction reverseString(s) {\n  return s.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 30
+      },
+      "latencyMs": 1486,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-03": {
+      "text": "```js\nfunction isPalindrome(s) {\n  // should ignore case and spaces\n  const cleaned = s.replace(/\\s+/g, \"\").toLowerCase();\n  return cleaned === cleaned.split(\"\").reverse().join(\"\");\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 109,
+        "outputTokens": 60
+      },
+      "latencyMs": 1841,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-04": {
+      "text": "```js\nfunction maxOf(arr) {\n  let best = arr[0];\n  for (const x of arr) {\n    if (x > best) best = x;\n  }\n  return best;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 106,
+        "outputTokens": 56
+      },
+      "latencyMs": 1521,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-05": {
+      "text": "```js\nfunction factorial(n) {\n  if (n === 0) return 1;\n  return n * factorial(n - 1);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 41
+      },
+      "latencyMs": 1544,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-06": {
+      "text": "```js\nfunction dedupe(arr) {\n  // keep first occurrence, preserve order\n  return arr.filter((x, i) => arr.indexOf(x) === i);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 100,
+        "outputTokens": 47
+      },
+      "latencyMs": 1702,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-07": {
+      "text": "```js\nfunction countWords(s) {\n  return s.trim() === \"\" ? 0 : s.trim().split(/\\s+/).length;\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 43
+      },
+      "latencyMs": 1876,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|code-08": {
+      "text": "```js\nfunction fizzbuzz(n) {\n  if (n % 15 === 0) return \"FizzBuzz\";\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  return String(n);\n}\n```",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 133,
+        "outputTokens": 82
+      },
+      "latencyMs": 2010,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-01": {
+      "text": "I need to find the average speed for the entire trip.\n\nAverage speed = Total distance / Total time\n\n**Step 1: Find the total distance**\n- First part: 180 km\n- Second part: 120 km\n- Total distance = 180 + 120 = 300 km\n\n**Step 2: Find the total time**\n- First part: 2.5 hours\n- Second part: 1.5 hours\n- Total time = 2.5 + 1.5 = 4 hours\n\n**Step 3: Calculate average speed**\nAverage speed = 300 km / 4 hours = 75 km/h\n\nAnswer: 75",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 159
+      },
+      "latencyMs": 2464,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-02": {
+      "text": "I need to find the original price of a shirt that costs $40 after a 20% discount.\n\nLet me denote the original price as x.\n\nIf there's a 20% discount, then the customer pays 80% of the original price (100% - 20% = 80%).\n\nSo: 0.80x = $40\n\nSolving for x:\nx = $40 ÷ 0.80\nx = $50\n\nLet me verify: If the original price is $50, then a 20% discount is $50 × 0.20 = $10\nThe final price would be $50 - $10 = $40 ✓\n\nAnswer: 50",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 57,
+        "outputTokens": 161
+      },
+      "latencyMs": 2859,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-03": {
+      "text": "I need to find Maya's current age.\n\nLet me denote Maya's current age as x.\n\nSetting up the equation based on the given information:\n- In 6 years, Maya will be: x + 6\n- 4 years ago, Maya was: x - 4\n- In 6 years, she will be twice as old as she was 4 years ago\n\nSo the equation is:\nx + 6 = 2(x - 4)\n\nSolving for x:\nx + 6 = 2x - 8\n6 + 8 = 2x - x\n14 = x\n\nLet me verify this answer:\n- Maya's current age: 14\n- In 6 years: 14 + 6 = 20\n- 4 years ago: 14 - 4 = 10\n- Is 20 twice 10? Yes! ✓\n\nAnswer: 14",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 62,
+        "outputTokens": 218
+      },
+      "latencyMs": 3455,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-04": {
+      "text": "I need to find the number of ways to choose 3 people from a group of 7 people, where the order doesn't matter (since it's a committee).\n\nThis is a combination problem, which uses the formula:\n\nC(n,r) = n! / (r!(n-r)!)\n\nWhere:\n- n = 7 (total number of people)\n- r = 3 (number of people to choose)\n\nCalculating:\n\nC(7,3) = 7! / (3!(7-3)!)\nC(7,3) = 7! / (3! × 4!)\nC(7,3) = (7 × 6 × 5 × 4!) / (3! × 4!)\nC(7,3) = (7 × 6 × 5) / (3 × 2 × 1)\nC(7,3) = 210 / 6\nC(7,3) = 35\n\nAnswer: 35",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 57,
+        "outputTokens": 234
+      },
+      "latencyMs": 2758,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-05": {
+      "text": "I need to find the amount in an account after 3 years with compound interest.\n\n**Given information:**\n- Principal (P) = $1000\n- Annual interest rate (r) = 5% = 0.05\n- Time (t) = 3 years\n- Compounded annually (n = 1 time per year)\n\n**Formula for compound interest:**\nA = P(1 + r/n)^(nt)\n\nWhere:\n- A = final amount\n- P = principal\n- r = annual interest rate (as a decimal)\n- n = number of times compounded per year\n- t = time in years\n\n**Calculation:**\nA = 1000(1 + 0.05/1)^(1×3)\nA = 1000(1 + 0.05)^3\nA = 1000(1.05)^3\nA = 1000(1.157625)\nA = 1157.625\n\n**Rounding to the nearest dollar:**\nA = $1158\n\nAnswer: 1158",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 69,
+        "outputTokens": 248
+      },
+      "latencyMs": 3567,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-06": {
+      "text": "I need to find how long it takes to fill the tank when both pipes A and B are open together.\n\n**Step 1: Find the rate of each pipe.**\n\n- Pipe A fills the tank in 6 hours\n  - Rate of Pipe A = 1/6 of the tank per hour\n\n- Pipe B fills the tank in 3 hours\n  - Rate of Pipe B = 1/3 of the tank per hour\n\n**Step 2: Find the combined rate.**\n\nWhen both pipes are open, their rates add together:\n- Combined rate = Rate of A + Rate of B\n- Combined rate = 1/6 + 1/3\n\nTo add these fractions, I need a common denominator:\n- 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2\n\nSo together, they fill 1/2 of the tank per hour.\n\n**Step 3: Find the time to fill the tank.**\n\nIf they fill 1/2 of the tank per hour, then:\n- Time = 1 ÷ (1/2) = 2 hours\n\nAnswer: 2",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 76,
+        "outputTokens": 276
+      },
+      "latencyMs": 4153,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-07": {
+      "text": "I need to find the pattern in the sequence 2, 6, 12, 20, 30, ...\n\nLet me look at the differences between consecutive terms:\n- 6 - 2 = 4\n- 12 - 6 = 6\n- 20 - 12 = 8\n- 30 - 20 = 10\n\nThe differences are 4, 6, 8, 10, ... which increase by 2 each time.\n\nThis suggests the sequence might have a formula. Let me check if there's a pattern with n:\n\nFor n = 1: 2\nFor n = 2: 6\nFor n = 3: 12\nFor n = 4: 20\nFor n = 5: 30\n\nLet me try to find a formula. I notice:\n- 2 = 1 × 2\n- 6 = 2 × 3\n- 12 = 3 × 4\n- 20 = 4 × 5\n- 30 = 5 × 6\n\nSo the pattern is: the nth term = n(n + 1)\n\nLet me verify:\n- Term 1: 1(2) = 2 ✓\n- Term 2: 2(3) = 6 ✓\n- Term 3: 3(4) = 12 ✓\n- Term 4: 4(5) = 20 ✓\n- Term 5: 5(6) = 30 ✓\n\nTherefore, the 10th term = 10(11) = 110\n\nAnswer: 110",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 68,
+        "outputTokens": 385
+      },
+      "latencyMs": 5338,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    },
+    "claude-sonnet-4-5|rsn-08": {
+      "text": "I need to find the cost of 12 pens and 20 pencils.\n\n**Finding the cost of pens:**\n- Pens sell at 3 for $2\n- I need 12 pens\n- Number of groups of 3: 12 ÷ 3 = 4 groups\n- Cost: 4 groups × $2 per group = $8\n\n**Finding the cost of pencils:**\n- Pencils sell at 5 for $1\n- I need 20 pencils\n- Number of groups of 5: 20 ÷ 5 = 4 groups\n- Cost: 4 groups × $1 per group = $4\n\n**Total cost:**\n$8 + $4 = $12\n\nAnswer: 12",
+      "toolCalls": [],
+      "usage": {
+        "inputTokens": 79,
+        "outputTokens": 187
+      },
+      "latencyMs": 2660,
+      "model": "claude-sonnet-4-5-20250929",
+      "stopReason": "end_turn"
+    }
+  }
+}

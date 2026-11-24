@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cls-01",
+    "type": "classification",
+    "prompt": "Classify the sentiment of this product review as positive, negative, or neutral. Reply with the single word.\n\nReview: The headphones arrived a day early and the noise cancelling is better than my old pair.",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "positive"
+    }
+  },
+  {
+    "id": "cls-02",
+    "type": "classification",
+    "prompt": "Classify the sentiment of this product review as positive, negative, or neutral. Reply with the single word.\n\nReview: Battery died after two weeks and support never answered my emails.",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "negative"
+    }
+  },
+  {
+    "id": "cls-03",
+    "type": "classification",
+    "prompt": "Classify the sentiment of this product review as positive, negative, or neutral. Reply with the single word.\n\nReview: It is a kettle. It boils water. Nothing more to say.",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "neutral"
+    }
+  },
+  {
+    "id": "cls-04",
+    "type": "classification",
+    "prompt": "Which category fits this headline: sports, technology, politics, or health? Reply with one word.\n\nHeadline: Central bank holds rates as lawmakers debate the spending bill",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "politics"
+    }
+  },
+  {
+    "id": "cls-05",
+    "type": "classification",
+    "prompt": "Which category fits this headline: sports, technology, politics, or health? Reply with one word.\n\nHeadline: New chip doubles battery life in flagship phones",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "technology"
+    }
+  },
+  {
+    "id": "cls-06",
+    "type": "classification",
+    "prompt": "Is this message spam or ham? Reply with one word.\n\nMessage: Congratulations! You have been selected for a free cruise, reply CLAIM now",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "spam"
+    }
+  },
+  {
+    "id": "cls-07",
+    "type": "classification",
+    "prompt": "What language is this sentence written in? Reply with the language name only.\n\nSentence: Het regent al de hele dag.",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "Dutch"
+    }
+  },
+  {
+    "id": "cls-08",
+    "type": "classification",
+    "prompt": "Classify the customer intent as refund, shipping, product_question, or other. Reply with one label.\n\nMessage: My order says delivered but there is nothing at my door.",
+    "maxTokens": 10,
+    "grader": {
+      "kind": "exact",
+      "expected": "shipping"
+    }
+  }
+]

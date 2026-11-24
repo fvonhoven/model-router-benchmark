@@ -1,0 +1,19 @@
+{
+  "name": "model-router-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Provider-agnostic chat client over Anthropic and OpenAI, a policy-driven model router with fallback, and a quality-per-dollar benchmark harness",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test 'src/**/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "measure": "node scripts/measure.ts",
+    "demo": "node scripts/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

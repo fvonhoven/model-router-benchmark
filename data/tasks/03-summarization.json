@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sum-01",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nThe Riverside Public Library announced it will stay open until midnight during exam weeks after a petition from local college students collected 3,000 signatures. The extended hours will run for four weeks and are funded by a grant from the Friends of the Library. Staff say study room bookings have already doubled.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "library",
+        "midnight",
+        "student"
+      ]
+    }
+  },
+  {
+    "id": "sum-02",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nMeadow Farms is recalling 40,000 cans of infant formula sold in six states after routine testing found traces of a bacterium that can cause illness in newborns. No illnesses have been reported. Customers can return the cans for a full refund, and the company has paused production at the affected plant.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "recall",
+        "formula",
+        "bacteri"
+      ]
+    }
+  },
+  {
+    "id": "sum-03",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nAfter two years of public hearings, the city council voted 7 to 2 to approve a protected bike lane along Main Street. Construction begins in spring and will remove 60 parking spaces. Business owners had opposed the plan, while cycling groups called it overdue.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "council",
+        "bike lane",
+        "main street"
+      ]
+    }
+  },
+  {
+    "id": "sum-04",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nA third consecutive dry summer has cut the regional wheat harvest by 18 percent, the agriculture ministry said. Flour prices rose 12 percent last month and bakers warn of further increases. The ministry will release strategic reserves in October.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "dry",
+        "wheat",
+        "price"
+      ]
+    }
+  },
+  {
+    "id": "sum-05",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nVoltcycle, a startup that recovers lithium and cobalt from used electric vehicle batteries, raised 40 million dollars in a Series B round led by Greenline Ventures. The money will fund a second recycling plant in Nevada and double the company's headcount by next year.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "voltcycle",
+        "40 million",
+        "recycl"
+      ]
+    }
+  },
+  {
+    "id": "sum-06",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nA study of 12,000 adults over 60 found that those who walked at least 30 minutes a day had systolic blood pressure about 6 points lower than those who did not, after adjusting for weight and diet. The researchers say the effect was strongest in people who had not exercised before.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "walk",
+        "blood pressure",
+        "60"
+      ]
+    }
+  },
+  {
+    "id": "sum-07",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nSkyway Airlines cancelled more than 200 flights on Monday after a software outage disabled its crew scheduling system for six hours. The airline said the fault was in a vendor update and offered affected passengers rebooking or refunds.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "200",
+        "flights",
+        "software"
+      ]
+    }
+  },
+  {
+    "id": "sum-08",
+    "type": "summarization",
+    "prompt": "Summarize the following in one sentence.\n\nThe National Museum agreed to return 72 bronze artifacts to Nigeria, ending a decade of negotiations. The pieces were taken during a colonial expedition in 1897. The museum will keep replicas and will co-host a touring exhibition with Nigerian curators.",
+    "maxTokens": 80,
+    "grader": {
+      "kind": "keywords",
+      "keywords": [
+        "museum",
+        "nigeria",
+        "return"
+      ]
+    }
+  }
+]

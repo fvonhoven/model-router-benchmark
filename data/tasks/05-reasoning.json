@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rsn-01",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "A train travels 180 km in 2.5 hours, then another 120 km in 1.5 hours. What is its average speed over the whole trip in km/h?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 75,
+      "tolerance": 0.01
+    }
+  },
+  {
+    "id": "rsn-02",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "A shirt costs $40 after a 20% discount. What was the original price in dollars?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 50,
+      "tolerance": 0.01
+    }
+  },
+  {
+    "id": "rsn-03",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "In 6 years Maya will be twice as old as she was 4 years ago. How old is Maya now?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 14,
+      "tolerance": 0.01
+    }
+  },
+  {
+    "id": "rsn-04",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "How many different committees of 3 people can be chosen from a group of 7 people?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 35,
+      "tolerance": 0.01
+    }
+  },
+  {
+    "id": "rsn-05",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "$1000 is invested at 5% interest compounded annually. How much is in the account after 3 years? Round to the nearest dollar.",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 1158,
+      "tolerance": 1
+    }
+  },
+  {
+    "id": "rsn-06",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "Pipe A fills a tank in 6 hours. Pipe B fills the same tank in 3 hours. How many hours does it take to fill the tank with both pipes open?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 2,
+      "tolerance": 0.01
+    }
+  },
+  {
+    "id": "rsn-07",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "The sequence 2, 6, 12, 20, 30, ... continues with the same pattern. What is the 10th term?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 110,
+      "tolerance": 0.01
+    }
+  },
+  {
+    "id": "rsn-08",
+    "type": "reasoning",
+    "system": "Solve the problem step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'.",
+    "prompt": "Pens sell at 3 for $2 and pencils at 5 for $1. What is the total cost in dollars of 12 pens and 20 pencils?",
+    "maxTokens": 400,
+    "grader": {
+      "kind": "numeric",
+      "expected": 12,
+      "tolerance": 0.01
+    }
+  }
+]

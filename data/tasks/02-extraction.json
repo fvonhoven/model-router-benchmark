@@ -1,0 +1,125 @@
+[
+  {
+    "id": "ext-01",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys invoice_number (string), vendor, total (number), due_date (YYYY-MM-DD). Output only the JSON.\n\nText: Invoice #4471 from Northwind Traders, issued 2024-03-02, total due $1,250.00 by 2024-04-01.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "invoice_number": "4471",
+        "vendor": "Northwind Traders",
+        "total": 1250,
+        "due_date": "2024-04-01"
+      }
+    }
+  },
+  {
+    "id": "ext-02",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys room, topic, attendees (array of names). Output only the JSON.\n\nText: Let's meet Tuesday March 12 at 3pm in room 4B to review the Q2 budget with Priya and Tom.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "room": "4B",
+        "topic": "Q2 budget",
+        "attendees": [
+          "Priya",
+          "Tom"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ext-03",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys name, age (number), profession, city. Output only the JSON.\n\nText: Dr. Elena Vasquez, 42, is a cardiologist at St. Mary's Hospital in Denver.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "name": "Elena Vasquez",
+        "age": 42,
+        "profession": "cardiologist",
+        "city": "Denver"
+      }
+    }
+  },
+  {
+    "id": "ext-04",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys brand, model, year (number), size, price (number). Output only the JSON.\n\nText: Trek FX 3 Disc hybrid bike, 2023 model, size M, asking 620 USD, pickup only in Austin.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "brand": "Trek",
+        "model": "FX 3 Disc",
+        "year": 2023,
+        "size": "M",
+        "price": 620
+      }
+    }
+  },
+  {
+    "id": "ext-05",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys flight, departure_time, arrival_time, gate. Output only the JSON.\n\nText: Flight BA117 departs London Heathrow at 08:25 and lands New York JFK at 11:10, gate B32.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "flight": "BA117",
+        "departure_time": "08:25",
+        "arrival_time": "11:10",
+        "gate": "B32"
+      }
+    }
+  },
+  {
+    "id": "ext-06",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys title, remote (boolean), min_salary (number), max_salary (number). Output only the JSON.\n\nText: Senior Backend Engineer, remote (US), 5+ years Go or Rust, salary 180k to 210k USD.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "title": "Senior Backend Engineer",
+        "remote": true,
+        "min_salary": 180000,
+        "max_salary": 210000
+      }
+    }
+  },
+  {
+    "id": "ext-07",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys oven_temp_f (number), bake_minutes (number), servings (number). Output only the JSON.\n\nText: Preheat oven to 425F. Bake for 35 minutes. Serves 4.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "oven_temp_f": 425,
+        "bake_minutes": 35,
+        "servings": 4
+      }
+    }
+  },
+  {
+    "id": "ext-08",
+    "type": "extraction",
+    "prompt": "Extract these fields from the text as a JSON object with keys ticket_id (number), user, version, priority, assignee. Output only the JSON.\n\nText: Ticket 88213: user jsmith cannot log in since the 2.4.1 update, priority high, assigned to Marta.",
+    "maxTokens": 200,
+    "grader": {
+      "kind": "json_fields",
+      "expected": {
+        "ticket_id": 88213,
+        "user": "jsmith",
+        "version": "2.4.1",
+        "priority": "high",
+        "assignee": "Marta"
+      }
+    }
+  }
+]

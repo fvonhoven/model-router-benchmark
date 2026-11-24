@@ -1,0 +1,276 @@
+[
+  {
+    "id": "code-01",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction sumTo(n) {\n  let total = 0;\n  for (let i = 1; i < n; i++) {\n    total += i;\n  }\n  return total;\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "sumTo",
+      "cases": [
+        {
+          "args": [
+            3
+          ],
+          "expected": 6
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": 55
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-02",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction reverseString(s) {\n  return s.split(\"\").reverse();\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "reverseString",
+      "cases": [
+        {
+          "args": [
+            "abc"
+          ],
+          "expected": "cba"
+        },
+        {
+          "args": [
+            ""
+          ],
+          "expected": ""
+        },
+        {
+          "args": [
+            "racecar"
+          ],
+          "expected": "racecar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-03",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction isPalindrome(s) {\n  // should ignore case and spaces\n  const cleaned = s.replace(/\\s+/g, \"\");\n  return cleaned === cleaned.split(\"\").reverse().join(\"\");\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "isPalindrome",
+      "cases": [
+        {
+          "args": [
+            "Racecar"
+          ],
+          "expected": true
+        },
+        {
+          "args": [
+            "hello"
+          ],
+          "expected": false
+        },
+        {
+          "args": [
+            "Never odd or even"
+          ],
+          "expected": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-04",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction maxOf(arr) {\n  let best = 0;\n  for (const x of arr) {\n    if (x > best) best = x;\n  }\n  return best;\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "maxOf",
+      "cases": [
+        {
+          "args": [
+            [
+              -5,
+              -2,
+              -9
+            ]
+          ],
+          "expected": -2
+        },
+        {
+          "args": [
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "expected": 3
+        },
+        {
+          "args": [
+            [
+              7
+            ]
+          ],
+          "expected": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-05",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction factorial(n) {\n  if (n === 0) return 0;\n  return n * factorial(n - 1);\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "factorial",
+      "cases": [
+        {
+          "args": [
+            0
+          ],
+          "expected": 1
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": 120
+        },
+        {
+          "args": [
+            1
+          ],
+          "expected": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-06",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction dedupe(arr) {\n  // keep first occurrence, preserve order\n  return arr.filter((x, i) => arr.lastIndexOf(x) === i);\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "dedupe",
+      "cases": [
+        {
+          "args": [
+            [
+              1,
+              2,
+              1,
+              3
+            ]
+          ],
+          "expected": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "args": [
+            [
+              3,
+              1,
+              3,
+              2
+            ]
+          ],
+          "expected": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "args": [
+            []
+          ],
+          "expected": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-07",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction countWords(s) {\n  return s.split(\" \").length;\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "countWords",
+      "cases": [
+        {
+          "args": [
+            "a b  c"
+          ],
+          "expected": 3
+        },
+        {
+          "args": [
+            ""
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            "  hello world "
+          ],
+          "expected": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "code-08",
+    "type": "code_fix",
+    "prompt": "This JavaScript function has a bug. Return the corrected function only, in a code block, keeping the same name and signature.\n\n```js\nfunction fizzbuzz(n) {\n  if (n % 3 === 0) return \"Fizz\";\n  if (n % 5 === 0) return \"Buzz\";\n  if (n % 15 === 0) return \"FizzBuzz\";\n  return String(n);\n}\n```",
+    "maxTokens": 300,
+    "grader": {
+      "kind": "code",
+      "functionName": "fizzbuzz",
+      "cases": [
+        {
+          "args": [
+            15
+          ],
+          "expected": "FizzBuzz"
+        },
+        {
+          "args": [
+            9
+          ],
+          "expected": "Fizz"
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": "Buzz"
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": "7"
+        }
+      ]
+    }
+  }
+]
