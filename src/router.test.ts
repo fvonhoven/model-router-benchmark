@@ -2,15 +2,15 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { classifyHeuristic, createClassifier } from "./classify.ts";
 import { ErrorKind, ProviderError } from "./errors.ts";
-import type { ModelSpec } from "./models.ts";
+import { specFor, type ModelSpec } from "./models.ts";
 import { createRouter, selectModel, type RouteDecision } from "./router.ts";
 import type { ChatClient, ChatResponse } from "./types.ts";
 
 const CHAIN: ModelSpec[] = [
   { model: "gpt-4o-mini", provider: "openai", tier: 1 },
-  { model: "claude-haiku-4-5", provider: "anthropic", tier: 1 },
+  { model: "claude-haiku-5-5", provider: "anthropic", tier: 1 },
   { model: "gpt-4o", provider: "openai", tier: 2 },
-  { model: "claude-sonnet-4-5", provider: "anthropic", tier: 3 },
+  { model: "claude-sonnet-5-5", provider: "anthropic", tier: 3 },
 ];
 
 const ok = (model: string, text = "ok"): ChatResponse => ({
@@ -48,9 +48,9 @@ describe("classifier", () => {
     let calls = 0;
     const modelClient: ChatClient = async () => {
       calls++;
-      return ok("claude-haiku-4-5", "complex");
+      return ok("claude-haiku-5-5", "complex");
     };
-    const classify = createClassifier({ client: modelClient, model: "claude-haiku-4-5" });
+    const classify = createClassifier({ client: modelClient, model: "claude-haiku-5-5" });
     const borderline = { messages: [{ role: "user" as const, content: "Extract the fields as JSON: name, city. Text: Ana lives in Lima." }] };
     assert.equal(classifyHeuristic(borderline).borderline, true);
     const c = await classify(borderline);
@@ -65,11 +65,11 @@ describe("selectModel", () => {
   it("picks the cheapest model whose tier covers the task", () => {
     assert.equal(selectModel(CHAIN, classifyHeuristic(simple), simple).chosen, "gpt-4o-mini");
     assert.equal(selectModel(CHAIN, classifyHeuristic(code), code).chosen, "gpt-4o");
-    assert.equal(selectModel(CHAIN, classifyHeuristic(reasoning), reasoning).chosen, "claude-sonnet-4-5");
+    assert.equal(selectModel(CHAIN, classifyHeuristic(reasoning), reasoning).chosen, "claude-sonnet-5-5");
   });
   it("orders fallback candidates forward from the chosen model, then wraps", () => {
     const s = selectModel(CHAIN, classifyHeuristic(code), code);
-    assert.deepEqual(s.candidates, ["gpt-4o", "claude-sonnet-4-5", "gpt-4o-mini", "claude-haiku-4-5"]);
+    assert.deepEqual(s.candidates, ["gpt-4o", "claude-sonnet-5-5", "gpt-4o-mini", "claude-haiku-5-5"]);
   });
 });
 
@@ -78,11 +78,11 @@ describe("router happy path", () => {
     const logged: RouteDecision[] = [];
     const route = createRouter({ chain: CHAIN, clients: { openai: echoClient, anthropic: echoClient }, sleep: noSleep, log: (d) => logged.push(d) });
     const { response, decision } = await route(reasoning);
-    assert.equal(response.model, "claude-sonnet-4-5");
-    assert.equal(decision.servedBy, "claude-sonnet-4-5");
+    assert.equal(response.model, "claude-sonnet-5-5");
+    assert.equal(decision.servedBy, "claude-sonnet-5-5");
     assert.match(decision.reason, /complex task needs tier 3/);
     assert.equal(logged.length, 1);
-    assert.deepEqual(decision.attempts, [{ model: "claude-sonnet-4-5", attempt: 0, outcome: "ok" }]);
+    assert.deepEqual(decision.attempts, [{ model: "claude-sonnet-5-5", attempt: 0, outcome: "ok" }]);
   });
 });
 
@@ -109,9 +109,9 @@ describe("router failure recovery", () => {
     const route = createRouter({ chain: CHAIN, clients: { openai: down, anthropic: echoClient }, sleep: noSleep, maxRetries: 1 });
     const { decision } = await route(code);
     assert.equal(decision.chosen, "gpt-4o");
-    assert.equal(decision.servedBy, "claude-sonnet-4-5");
+    assert.equal(decision.servedBy, "claude-sonnet-5-5");
     const outcomes = decision.attempts.map((a) => `${a.model}:${a.outcome}`);
-    assert.deepEqual(outcomes, ["gpt-4o:retry", "gpt-4o:fallback", "claude-sonnet-4-5:ok"]);
+    assert.deepEqual(outcomes, ["gpt-4o:retry", "gpt-4o:fallback", "claude-sonnet-5-5:ok"]);
   });
 
   it("does not retry or fall back on a non-retryable error", async () => {
@@ -124,12 +124,14 @@ describe("router failure recovery", () => {
 
   it("applies a cost ceiling that excludes the preferred model", async () => {
     const decisions: RouteDecision[] = [];
-    // A long prompt with a generous maxTokens makes sonnet's worst-case estimate exceed the ceiling.
+    // A long prompt with a generous maxTokens makes the worst-case estimate for sonnet and gpt-4o exceed
+    // the ceiling (they are priced within cents of each other), leaving the tier 1 models.
     const req = { ...reasoning, messages: [{ role: "user" as const, content: reasoning.messages[0]!.content.repeat(20) }], maxTokens: 800 };
-    const route = createRouter({ chain: CHAIN, clients: { openai: echoClient, anthropic: echoClient }, sleep: noSleep, costCeilingUsd: 0.01, log: (d) => decisions.push(d) });
+    const route = createRouter({ chain: CHAIN, clients: { openai: echoClient, anthropic: echoClient }, sleep: noSleep, costCeilingUsd: 0.008, log: (d) => decisions.push(d) });
     const { decision } = await route(req);
-    assert.ok(decision.excluded.some((x) => x.model === "claude-sonnet-4-5"), "sonnet should be excluded by the ceiling");
-    assert.equal(decision.chosen, "gpt-4o");
+    assert.ok(decision.excluded.some((x) => x.model === "claude-sonnet-5-5"), "sonnet should be excluded by the ceiling");
+    assert.ok(decision.excluded.some((x) => x.model === "gpt-4o"), "gpt-4o should be excluded by the ceiling");
+    assert.equal(specFor(decision.chosen).tier, 1);
     assert.match(decision.reason, /strongest affordable/);
   });
 

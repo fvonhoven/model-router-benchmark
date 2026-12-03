@@ -9,7 +9,7 @@ const TEXT_RESPONSE = {
   id: "msg_01XFDUDYJgAACzvnptvVoYEL",
   type: "message",
   role: "assistant",
-  model: "claude-haiku-4-5-20251001",
+  model: "claude-haiku-5-5",
   content: [{ type: "text", text: "positive" }],
   stop_reason: "end_turn",
   stop_sequence: null,
@@ -20,7 +20,7 @@ const TOOL_RESPONSE = {
   id: "msg_01Aq9w938a90dw8q",
   type: "message",
   role: "assistant",
-  model: "claude-sonnet-4-5-20250929",
+  model: "claude-sonnet-5-5",
   content: [
     { type: "text", text: "I will look that up." },
     { type: "tool_use", id: "toolu_01A09q90qw90lq917835lq9", name: "get_weather", input: { location: "San Francisco, CA", unit: "celsius" } },
@@ -35,7 +35,7 @@ const fakeFetch = (status: number, body: string): FetchLike => async () => new R
 describe("anthropic request mapping", () => {
   it("maps system, max_tokens and tools to the Messages API shape", () => {
     const body = toAnthropicRequest({
-      model: "claude-haiku-4-5",
+      model: "claude-haiku-5-5",
       system: "be brief",
       messages: [{ role: "user", content: "hi" }],
       maxTokens: 50,
@@ -76,7 +76,7 @@ describe("anthropic response normalization", () => {
 });
 
 describe("anthropic client over fetch", () => {
-  const req = { model: "claude-haiku-4-5", messages: [{ role: "user" as const, content: "hi" }] };
+  const req = { model: "claude-haiku-5-5", messages: [{ role: "user" as const, content: "hi" }] };
 
   it("sends the api key header and parses the body", async () => {
     let seen: RequestInit | undefined;

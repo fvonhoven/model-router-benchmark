@@ -14,7 +14,7 @@ const TASKS: Task[] = [
 
 const CHAIN: ModelSpec[] = [
   { model: "gpt-4o-mini", provider: "openai", tier: 1 },
-  { model: "claude-sonnet-4-5", provider: "anthropic", tier: 3 },
+  { model: "claude-sonnet-5-5", provider: "anthropic", tier: 3 },
 ];
 
 const reply = (text: string, out = 5): ChatResponse => ({ text, toolCalls: [], usage: { inputTokens: 20, outputTokens: out }, latencyMs: 100, model: "", stopReason: "end_turn" });
@@ -23,29 +23,29 @@ const reply = (text: string, out = 5): ChatResponse => ({ text, toolCalls: [], u
 const answers: Record<string, string> = {
   "gpt-4o-mini|c1": "good",
   "gpt-4o-mini|r1": "3 x 4 + 2 x 2 = 12 + 2 = 14. Answer: 14",
-  "claude-sonnet-4-5|c1": "good",
-  "claude-sonnet-4-5|r1": "3 x 4 = 12, 2 x 2 = 4, total 16. Answer: 16",
+  "claude-sonnet-5-5|c1": "good",
+  "claude-sonnet-5-5|r1": "3 x 4 = 12, 2 x 2 = 4, total 16. Answer: 16",
 };
 const clientFor = (): ChatClient => async (req) => reply(answers[`${req.model}|${req.messages[0]!.content === TASKS[0]!.prompt ? "c1" : "r1"}`]!);
 
 describe("benchmark harness", () => {
   it("runs every task against every model and aggregates per type", async () => {
-    const results = await runBenchmark(TASKS, ["gpt-4o-mini", "claude-sonnet-4-5"], clientFor);
+    const results = await runBenchmark(TASKS, ["gpt-4o-mini", "claude-sonnet-5-5"], clientFor);
     assert.equal(results.length, 4);
-    const rows = aggregate(results, ["gpt-4o-mini", "claude-sonnet-4-5"]);
+    const rows = aggregate(results, ["gpt-4o-mini", "claude-sonnet-5-5"]);
     const miniReasoning = rows.find((r) => r.type === "reasoning" && r.model === "gpt-4o-mini")!;
     assert.equal(miniReasoning.accuracy, 0);
-    const sonnetAll = rows.find((r) => r.type === "all" && r.model === "claude-sonnet-4-5")!;
+    const sonnetAll = rows.find((r) => r.type === "all" && r.model === "claude-sonnet-5-5")!;
     assert.equal(sonnetAll.accuracy, 1);
     assert.ok(sonnetAll.costPerTask > miniReasoning.costPerTask);
     assert.ok(sonnetAll.qualityPerDollar > 0);
   });
 
   it("scores router, always-best and always-cheapest from the same results", async () => {
-    const results = await runBenchmark(TASKS, ["gpt-4o-mini", "claude-sonnet-4-5"], clientFor);
+    const results = await runBenchmark(TASKS, ["gpt-4o-mini", "claude-sonnet-5-5"], clientFor);
     const [router, best, cheapest] = await evaluateStrategies(TASKS, results, CHAIN);
     assert.equal(router!.accuracy, 1, "router sends the label to mini and the arithmetic to sonnet");
-    assert.deepEqual(router!.modelShare, { "gpt-4o-mini": 1, "claude-sonnet-4-5": 1 });
+    assert.deepEqual(router!.modelShare, { "gpt-4o-mini": 1, "claude-sonnet-5-5": 1 });
     assert.equal(best!.accuracy, 1);
     assert.equal(cheapest!.accuracy, 0.5);
     assert.ok(router!.totalCostUsd < best!.totalCostUsd);

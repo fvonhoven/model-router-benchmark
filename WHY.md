@@ -2,7 +2,7 @@
 
 ## Tradeoffs I took on purpose
 
-The repo was built without API keys, so the first Results table was 160 hand-written responses in which the cheap models failed where I expected them to: arithmetic with a trap, code with an edge case, a number typed as a string. The live run kept one of those guesses and broke the rest. The code edge case (an empty string) did catch gpt-4o-mini and claude-haiku-4-5. No model returned a number as a string, the OpenAI models missed reasoning tasks by running out of output tokens rather than by falling for a trap, and the router ended up more accurate than always using the strongest model. That is the argument for measuring instead of authoring.
+The repo was built without API keys, so the first Results table was 160 hand-written responses in which the cheap models failed where I expected them to: arithmetic with a trap, code with an edge case, a number typed as a string. The live run kept one of those guesses and broke the rest. The code edge case (an empty string) did catch gpt-4o-mini and claude-haiku-5-5. No model returned a number as a string, the OpenAI models missed reasoning tasks by running out of output tokens rather than by falling for a trap, and the router ended up more accurate than always using the strongest model. That is the argument for measuring instead of authoring.
 
 The router evaluation is a lookup over the benchmark run, not a second set of calls. Every strategy sees the same model output for a task, and it costs nothing. It also means the evaluation never exercises retries or fallback; tests and the demo cover those.
 

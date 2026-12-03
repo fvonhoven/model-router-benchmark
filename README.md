@@ -60,6 +60,9 @@ Part 2, the benchmark:
 
 ## Results
 
+
+Model note: the numbers below were measured with claude-sonnet-4-5 and claude-haiku-4-5 (and gpt-4o-mini where shown) before Anthropic retired the 4.5 models on November 30, 2026. The code now defaults to claude-sonnet-5-5 and claude-haiku-5-5 at their current list prices, so a fresh `npm run measure` will produce different cost figures. These tables stay until it is re-run.
+
 Live, 2026-11-19: 160 real calls (40 tasks x 4 models) at temperature 0, graded by code, recorded to `data/replay/replay.json`. Token counts are the providers' reported usage and latencies are measured wall time. `npm run measure` with no keys replays that recording and prints these tables.
 
 How to read the first table: each row is one model on one task type (8 tasks each, 40 for the `all` rows). Accuracy is the share of tasks the programmatic grader passed. Cost per task is the mean of real token counts times list price. Quality per dollar is accuracy divided by cost per task, which reads as "correct answers per dollar spent". It rewards cheapness heavily, so read it next to the accuracy column, not instead of it.
